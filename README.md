@@ -60,8 +60,10 @@ py -3.12 -m venv .venv
 
 1. Follow the [dataset instructions](data/README.md) and save the CSV as `data/cumulative.csv`. The first row should contain the column names, including `kepid`, `kepoi_name` and `koi_disposition`.
 2. Open the project in VS Code with the Python and Jupyter extensions. Select the project's `.venv` as the notebook kernel.
-3. To reproduce the benchmark, open Notebook 03 and run all cells in order. It loads the CSV directly. If you also run Notebooks 01 and 02, start their kernels in the `notebooks/` directory so their relative data paths resolve.
-
+3. Run the notebooks in numerical order to follow the complete
+   analysis. Alternatively, run `03_baseline_modelling.ipynb`
+   directly to reproduce the classification benchmarks.
+   
 ## Development roadmap
 
 - [x] Explore the data and benchmark logistic regression on unseen stars.
